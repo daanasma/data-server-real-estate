@@ -1,0 +1,6 @@
+pyarrow
+shapely
+polars
+duckdb
+geopandas
+pmtiles
